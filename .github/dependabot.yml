@@ -15,3 +15,7 @@ updates:
     directory: /.docker/php
     patterns: ["*"]
     multi-ecosystem-group: all-dependencies
+    ignore:
+      # The image does not build on PHP 8.6 yet: Xdebug cannot be installed.
+      - dependency-name: php
+        versions: [">=8.6"]
